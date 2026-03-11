@@ -1,0 +1,16 @@
+# Build and distribution
+dist/
+build/
+*.spec
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+
+# Project-specific excludes
+PERFORMANCE.md
